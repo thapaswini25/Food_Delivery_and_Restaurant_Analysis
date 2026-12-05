@@ -7,6 +7,22 @@
 
 This project delivers a comprehensive market intelligence analysis of Bangalore's restaurant ecosystem using historical Zomato restaurant data. The primary objective is to support entrepreneurs and restaurant owners in identifying promising market segments, evaluating competition and developing effective pricing and delivery strategies.
 
+## Dataset Information
+
+This project utilizes the Zomato Bangalore Restaurants dataset to analyze restaurant market trends, customer preferences, competitive landscapes and pricing patterns.
+
+| Attribute | Description |
+|---|---|
+| Dataset Name | Zomato Bangalore Restaurants |
+| Data Source | Kaggle |
+| Total Records | 51,717 |
+| Total Columns | 17 |
+| File Format | CSV |
+| Geographic Coverage | Bangalore, India |
+| Key Attributes | Restaurant name, location, ratings, votes, cuisines, pricing and online ordering |
+
+**Download Dataset:** [Zomato Bangalore Restaurants Dataset](https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants)
+
 ## Business Challenge
 
 Entering a competitive food service market requires a thorough understanding of restaurant concentration, cuisine availability, customer satisfaction and digital ordering adoption.
