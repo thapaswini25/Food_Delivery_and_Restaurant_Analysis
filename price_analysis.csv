@@ -1,0 +1,5 @@
+price_band,restaurant_count,rated_count,average_rating,median_votes
+Under 300,3206,2016,3.55,8.0
+300-599,5984,4478,3.55,20.0
+600-999,2205,1979,3.66,93.0
+1000+,1044,1002,4.03,383.0

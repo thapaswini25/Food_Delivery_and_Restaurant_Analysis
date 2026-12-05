@@ -1,0 +1,107 @@
+cuisine,restaurant_count,rated_count,average_rating,median_cost
+North Indian,5029,3933,3.57,450.0
+Chinese,3595,2891,3.54,450.0
+South Indian,2373,1662,3.57,300.0
+Fast Food,2128,1634,3.56,350.0
+Biryani,1757,1313,3.52,400.0
+Desserts,1279,1008,3.79,400.0
+Beverages,1143,869,3.73,300.0
+Continental,957,843,3.89,800.0
+Cafe,762,686,3.8,600.0
+Street Food,739,612,3.59,250.0
+Bakery,719,503,3.62,400.0
+Italian,556,510,3.88,700.0
+Andhra,476,386,3.53,500.0
+Ice Cream,472,380,3.77,250.0
+Pizza,440,401,3.74,600.0
+Burger,409,371,3.73,500.0
+Rolls,393,305,3.49,300.0
+Seafood,374,327,3.72,600.0
+Mughlai,371,310,3.67,600.0
+Kerala,316,251,3.56,400.0
+Juices,310,206,3.59,200.0
+Momos,274,246,3.71,400.0
+Mithai,272,214,3.59,250.0
+Kebab,253,175,3.58,400.0
+Arabian,252,197,3.59,450.0
+American,222,199,3.97,700.0
+Sandwich,217,170,3.73,400.0
+Asian,213,193,4.09,1200.0
+Salad,201,180,3.92,600.0
+Thai,200,188,3.85,800.0
+Healthy Food,190,153,3.8,500.0
+Finger Food,183,164,3.94,1300.0
+BBQ,152,129,4.0,775.0
+Bengali,141,110,3.54,400.0
+Mangalorean,124,113,3.7,600.0
+European,110,105,4.17,1500.0
+Mexican,109,102,3.93,600.0
+Hyderabadi,93,68,3.48,500.0
+Tea,92,64,3.66,250.0
+Mediterranean,89,86,4.2,1500.0
+Steak,79,76,4.04,1000.0
+Tibetan,64,56,3.59,375.0
+Japanese,46,45,4.2,1575.0
+Chettinad,43,38,3.55,600.0
+Maharashtrian,36,28,3.71,300.0
+Rajasthani,36,29,3.87,375.0
+Charcoal Chicken,34,23,3.5,400.0
+Oriya,34,28,3.52,350.0
+Vietnamese,32,32,3.96,850.0
+Lebanese,30,26,3.69,500.0
+Middle Eastern,27,16,3.78,400.0
+Coffee,27,18,3.89,400.0
+Modern Indian,24,22,4.26,1500.0
+Korean,23,23,4.17,1300.0
+Turkish,22,20,3.95,425.0
+Gujarati,21,20,3.74,300.0
+French,20,18,4.03,1150.0
+Bihari,19,12,3.72,300.0
+Malaysian,18,18,4.22,1200.0
+Kashmiri,16,7,3.4,400.0
+Indonesian,13,13,4.05,800.0
+Goan,13,13,3.95,1000.0
+Nepalese,11,10,3.83,400.0
+Lucknowi,10,8,3.79,650.0
+Konkan,10,10,4.16,925.0
+North Eastern,10,6,3.72,425.0
+Afghan,9,7,3.99,750.0
+Tex-Mex,9,9,3.9,1400.0
+Roast Chicken,8,8,3.55,300.0
+Spanish,8,8,4.15,1650.0
+Wraps,8,6,4.08,700.0
+Sushi,7,7,4.14,1400.0
+Singaporean,7,7,4.4,1500.0
+Burmese,7,7,4.21,1400.0
+Awadhi,6,5,3.98,450.0
+Drinks Only,5,1,3.3,100.0
+Tamil,4,3,3.67,225.0
+Greek,4,4,3.88,450.0
+Assamese,4,4,3.65,650.0
+Bar Food,4,2,4.2,1300.0
+Grill,4,4,3.58,1400.0
+Iranian,4,4,3.85,950.0
+Afghani,3,3,3.87,1350.0
+Naga,3,3,4.1,750.0
+Parsi,3,3,3.97,1000.0
+African,3,3,4.5,1000.0
+British,2,2,4.25,1500.0
+Belgian,2,1,4.3,375.0
+Bubble Tea,2,2,4.0,350.0
+German,2,2,4.3,1550.0
+Portuguese,2,2,4.2,1200.0
+Sri Lankan,2,2,4.25,1100.0
+South American,2,1,4.1,650.0
+Hot dogs,2,2,3.55,350.0
+Pan Asian,2,1,3.0,800.0
+Paan,2,1,3.3,100.0
+Australian,1,1,3.8,400.0
+Cantonese,1,1,4.6,2800.0
+Bohri,1,1,3.6,300.0
+Mongolian,1,1,3.8,500.0
+Jewish,1,1,4.3,700.0
+Malwani,1,0,,450.0
+Sindhi,1,1,4.2,1100.0
+Russian,1,1,4.2,1300.0
+Raw Meats,1,1,3.7,350.0
+Vegan,1,1,4.3,700.0
